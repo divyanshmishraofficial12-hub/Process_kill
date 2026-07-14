@@ -1,0 +1,7 @@
+[Unit]
+Description=Preview high-load background processes safely
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/nakama/Desktop/process_kill/process_auto_killer.py --dry-run
+User=%i
